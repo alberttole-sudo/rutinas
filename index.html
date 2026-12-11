@@ -411,6 +411,105 @@ body.hero-on::before{background:var(--band,var(--hero-bg))}
 .pill-s{font-family:var(--f-ui);font-size:11px;font-weight:700;background:var(--accent-soft);color:var(--accent);border-radius:99px;padding:1px 8px;margin-left:6px;vertical-align:2px}
 @media (prefers-reduced-motion: reduce){*{transition:none!important;animation:none!important}}
 @media (max-width:380px){.hday{font-size:36px}.tiles b,.big3 b{font-size:26px}.cd{font-size:12px}}
+.rules{margin-top:16px;position:relative;background:var(--surface);border:1.5px solid color-mix(in srgb,var(--c) 70%,var(--line));border-radius:16px;padding:14px 14px 8px;box-shadow:0 1px 0 var(--line),inset 0 0 0 4px var(--surface),inset 0 0 0 5px color-mix(in srgb,var(--c) 22%,transparent)}
+.rules .rh{display:flex;align-items:center;gap:10px;padding-bottom:10px;border-bottom:1px dashed color-mix(in srgb,var(--c) 40%,var(--line))}
+.rules .seal{flex:none;width:40px;height:40px;border-radius:50%;background:var(--c);color:#fff;display:grid;place-items:center;box-shadow:0 0 0 3px var(--surface),0 0 0 4.5px var(--c)}
+.rules .seal svg{width:21px;height:21px}
+.rules .rh small{display:block;font-family:var(--f-ui);font-size:10.5px;letter-spacing:.16em;text-transform:uppercase;color:var(--c);font-weight:700}
+.rules .rh b{display:block;font-family:var(--f-display);font-weight:400;font-size:21px;line-height:1.1}
+.rules ol{list-style:none;margin:0;padding:0}
+.rl{display:flex;align-items:center;gap:12px;padding:10px 0;border-top:1px solid var(--line)}
+.rl:first-child{border-top:0}
+.rti{flex:none;width:30px;height:30px;border-radius:50%;display:grid;place-items:center;color:var(--rc);background:color-mix(in srgb,var(--rc) 14%,var(--surface));border:1.5px solid color-mix(in srgb,var(--rc) 55%,transparent)}
+.rti svg{width:16px;height:16px}
+.rt-t{flex:1;min-width:0;font-family:var(--f-display);font-size:20px;line-height:1.2;overflow-wrap:anywhere}
+.rt-t em{display:block;font-style:normal;font-family:var(--f-ui);font-size:10.5px;letter-spacing:.14em;text-transform:uppercase;font-weight:700;color:var(--muted);margin-bottom:1px}
+.rl.no .rt-t em{color:var(--del)}.rl.si .rt-t em{color:var(--ok)}.rl.cond .rt-t em{color:var(--gold)}
+.rn{flex:none;font-family:var(--f-display);font-style:italic;font-size:16px;color:color-mix(in srgb,var(--c) 70%,var(--muted))}
+.rbadge{display:inline-flex;align-items:center;gap:3px;font-family:var(--f-ui);font-weight:600;color:var(--c)}
+.rbadge svg{width:13px;height:13px}
+.rledit{display:flex;flex-direction:column;gap:6px}
+.rledit .re{display:flex;gap:8px;align-items:center}
+.rledit .rtype{flex:none;background:none;border:0;padding:0;width:34px;height:34px;display:grid;place-items:center}
+.rledit input{flex:1;min-width:0;border:1px solid var(--line);background:var(--bg);border-radius:10px;padding:9px 10px;font-size:15px}
+.rledit button.x{flex:none;width:34px;height:34px;border-radius:10px;border:1px solid var(--line);background:var(--surface);color:var(--muted);display:grid;place-items:center;padding:0;font-size:18px}
+.addrule{font-family:var(--f-ui);font-size:13px;font-weight:600;color:var(--rc);background:none;border:1px dashed color-mix(in srgb,var(--rc) 60%,var(--line));border-radius:99px;padding:6px 11px;min-height:34px}
+.revlink{display:flex;align-items:center;gap:10px;width:100%;margin-top:16px;background:var(--surface);border:1px solid color-mix(in srgb,var(--gold) 60%,var(--line));border-radius:14px;padding:12px 14px;text-align:left;color:var(--ink)}
+.revlink span{flex:1}
+.revlink small{display:block;font-family:var(--f-ui);font-size:10.5px;letter-spacing:.16em;text-transform:uppercase;color:var(--gold);font-weight:700}
+.revlink b{display:block;font-family:var(--f-display);font-weight:400;font-size:20px;line-height:1.15}
+.revlink svg{width:20px;height:20px;color:var(--gold)}
+.tiles .tdl{display:block;font-style:normal;font-family:var(--f-ui);font-size:12px;color:var(--muted);margin-top:2px}
+.tiles .hl .tdl{color:var(--accent-ink);opacity:.85}
+.dch{font-family:var(--f-ui);font-weight:700;font-size:12px;white-space:nowrap}
+.dch.up{color:var(--ok)}.dch.down{color:var(--del)}.dch.eq{color:var(--muted);font-weight:600}
+.tiles .hl .dch{color:inherit}
+.hls{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:8px;margin-top:16px}
+.hlc{display:flex;flex-direction:column;align-items:flex-start;gap:4px;background:var(--surface);border:1px solid var(--line);border-top:3px solid var(--c);border-radius:12px;padding:10px 12px;text-align:left;color:var(--ink)}
+.hlc small{font-family:var(--f-ui);font-size:10.5px;letter-spacing:.1em;text-transform:uppercase;color:var(--muted);font-weight:700}
+.hlc .ic{width:30px;height:30px;border-radius:50%;background:var(--c);color:#fff;display:grid;place-items:center}
+.hlc .ic svg{width:15px;height:15px}
+.hlc b{font-weight:500;font-size:16px;line-height:1.2}
+.hlc em{font-style:normal;font-family:var(--f-ui);font-size:12.5px;font-weight:700;color:var(--c)}
+.rvr{display:flex;gap:12px;width:100%;background:none;border:0;border-top:1px solid var(--line);padding:12px 0;text-align:left;color:var(--ink)}
+.rvr:first-child{border-top:0;padding-top:0}
+.rvr:last-child{padding-bottom:0}
+.rvr .ic{flex:none;width:34px;height:34px;border-radius:50%;background:var(--c);color:#fff;display:grid;place-items:center}
+.rvr .ic svg{width:17px;height:17px}
+.rvr .bd{flex:1;min-width:0;display:flex;flex-direction:column;gap:4px}
+.rvr .l1{display:flex;align-items:baseline;gap:8px}
+.rvr .l1 b{flex:1;min-width:0;font-weight:500;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.rvr .pc{flex:none;font-family:var(--f-display);font-size:24px;line-height:1;font-variant-numeric:tabular-nums}
+.rvr .l2{font-family:var(--f-ui);font-size:12.5px;color:var(--muted);display:flex;gap:8px;flex-wrap:wrap;align-items:baseline}
+.rvr .meter{height:5px;border-radius:99px;background:var(--line);overflow:hidden}
+.rvr .meter i{display:block;height:100%;background:var(--c);border-radius:99px}
+.mstrip{display:grid;grid-template-columns:repeat(31,minmax(0,1fr));gap:2px;margin-top:2px}
+.mstrip i{height:9px;border-radius:2px;background:var(--line)}
+.mstrip i.on{background:var(--c)}
+.mstrip i.off{background:transparent;box-shadow:inset 0 0 0 1px var(--line)}
+.mstrip i.na,.mstrip i.f{background:transparent}
+.ygrid{overflow:hidden;padding:12px 10px}
+.yr{display:grid;grid-template-columns:minmax(50px,1.3fr) repeat(12,minmax(0,1fr));gap:2px;align-items:center;margin-top:3px}
+.yr>span{font-family:var(--f-ui);font-size:12px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;display:flex;align-items:center;gap:5px;min-width:0}
+.yr>span i{flex:none;width:8px;height:8px;border-radius:50%}
+.yr.hd b{font-family:var(--f-ui);font-size:10.5px;font-weight:700;color:var(--gold);text-align:center}
+.yr.tot>span{font-weight:700}
+.yc{aspect-ratio:1;border:0;border-radius:5px;padding:0;background:color-mix(in srgb,var(--c) calc(var(--a) * 100%),var(--bg));display:grid;place-items:center;min-width:0}
+.yc span{font-family:var(--f-ui);font-size:8.5px;letter-spacing:-.02em;font-weight:700;color:var(--ink);font-variant-numeric:tabular-nums}
+.yc.sel{outline:2px solid var(--ink);outline-offset:1px}
+.yc.fut{background:transparent;box-shadow:inset 0 0 0 1px var(--line)}
+.mnote{width:100%;min-height:110px;border:1px solid var(--line);background:var(--surface);border-radius:12px;padding:12px;font-size:16px;line-height:1.45;resize:vertical}
+.mrev{border-color:var(--gold)}
+.minis{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+.mini{display:block;width:100%;text-align:left;background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:9px 8px 8px;color:var(--ink);min-width:0}
+.mini .mh{display:flex;align-items:baseline;gap:6px}
+.mini .mh b{flex:1;min-width:0;font-family:var(--f-display);font-weight:400;font-size:16px;line-height:1.1;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.mini .mn{flex:none;font-family:var(--f-ui);font-size:11.5px;font-weight:700;color:var(--c);font-variant-numeric:tabular-nums}
+.mini .ms{display:block;font-family:var(--f-ui);font-size:10.5px;color:var(--muted);margin-top:1px}
+.mini .mg{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:2px;margin-top:6px}
+.mini .mg em{font-style:normal;font-family:var(--f-ui);font-size:8px;font-weight:700;color:var(--gold);text-align:center}
+.mini .mg i{aspect-ratio:1;border-radius:4px;font-style:normal;font-family:var(--f-ui);font-size:8px;font-weight:600;display:grid;place-items:center;color:var(--muted);background:var(--bg);font-variant-numeric:tabular-nums;min-width:0}
+.mini .mg i.x{background:transparent}
+.mini .mg i.on{background:var(--c);color:#fff}
+.mini .mg i.off{background:transparent;box-shadow:inset 0 0 0 1.2px color-mix(in srgb,var(--del) 55%,transparent);color:var(--del)}
+.mini .mg i.rs{background:repeating-linear-gradient(135deg,var(--bg) 0 3px,var(--line) 3px 4px)}
+.mini .mg i.ps{opacity:.35}
+.mini .mg i.f{background:transparent;color:color-mix(in srgb,var(--muted) 55%,transparent);font-weight:400}
+.mini .mg i.td{outline:1.5px solid var(--today-bg);outline-offset:0}
+.ordb{padding:0!important;letter-spacing:0!important;text-transform:none!important;font-size:13.5px!important}
+.ordb.on{color:var(--ok)!important}
+.mwrap{position:relative;min-width:0}
+.minis.editing .mini{pointer-events:none;opacity:.88;border-style:dashed;border-color:var(--c)}
+.mvbar{display:flex;gap:6px;margin-top:5px}
+.mvbar button{flex:1;height:36px;border-radius:10px;border:1px solid var(--line);background:var(--surface);color:var(--ink);display:grid;place-items:center;padding:0}
+.mvbar button svg{width:18px;height:18px}
+.mvbar button[disabled]{opacity:.3}
+.mlegend{display:flex;flex-wrap:wrap;justify-content:center;gap:6px 14px;margin-top:12px;font-family:var(--f-ui);font-size:12px;color:var(--muted)}
+.mlegend span{display:inline-flex;align-items:center;gap:5px}
+.mlegend i{width:11px;height:11px;border-radius:3px;background:var(--ink)}
+.mlegend i.off{background:transparent;box-shadow:inset 0 0 0 1.2px var(--del)}
+.mlegend i.rs{background:repeating-linear-gradient(135deg,var(--bg) 0 3px,var(--line) 3px 4px);box-shadow:inset 0 0 0 1px var(--line)}
+.mlegend i.td{background:transparent;outline:1.5px solid var(--today-bg)}
 </style>
 </head>
 <body>
@@ -517,7 +616,7 @@ function save(){ try { localStorage.setItem(KEY, JSON.stringify(state)); } catch
 function fixR(r){
   r.done = r.done || {}; r.rule = r.rule || {type:"daily"}; r.notes = r.notes || {};
   if (!r.goal) r.goal = 1; if (typeof r.time !== "string") r.time = ""; if (typeof r.unit !== "string") r.unit = "";
-  if (!Array.isArray(r.steps)) r.steps = []; r.stepsDone = r.stepsDone || {}; if (!Array.isArray(r.pauses)) r.pauses = [];
+  if (!Array.isArray(r.steps)) r.steps = []; if (!Array.isArray(r.rules)) r.rules = []; r.stepsDone = r.stepsDone || {}; if (!Array.isArray(r.pauses)) r.pauses = [];
   for (const k in r.done) if (r.done[k] === true) r.done[k] = 1;
 }
 
@@ -528,7 +627,7 @@ function seed(){
   const skin = mk("Skincare de noche","frasco",COLORS[12],{type:"daily"},"noche",{steps:[{id:"s1",text:"Desmaquillar"},{id:"s2",text:"Limpiador"},{id:"s3",text:"Sérum"},{id:"s4",text:"Crema hidratante"}]});
   const agua = mk("Beber agua","vaso",COLORS[8],{type:"daily"},"",{goal:8, unit:"vasos"});
   const dep = mk("Deporte","pesa",COLORS[0],{type:"weekly",times:3},"tarde");
-  const leer = mk("Leer 20 minutos","libro",COLORS[2],{type:"daily"},"noche");
+  const leer = mk("Leer 20 minutos","libro",COLORS[2],{type:"daily"},"noche",{rules:[{id:"r1",t:"no",text:"Nada de móvil mientras leo"},{id:"r2",t:"si",text:"El audiolibro también cuenta"},{id:"r3",t:"cond",text:"Mejor en la cama, antes de dormir"}]});
   const ing = mk("Inglés","globo",COLORS[5],{type:"days",days:[0,2,4]},"tarde");
   const rest = {}; rest[addDays(td,-16)] = 1; rest[addDays(td,-47)] = 1;
   for (let d = start; d < td; d = addDays(d,1)) {
@@ -632,27 +731,35 @@ const medalList = r => r.rule.type === "weekly" ? MEDAL_W : MEDAL_D;
 const MEDALS = r => medalList(r).map(x => x[0]);
 const medalInfo = (r,t) => { const i = MEDALS(r).indexOf(t), x = medalList(r)[i]; return {t, big:x[1], small:x[2], name:x[3], tier:i, tierName:TIERS[i]}; };
 const medalDisc = (r,t,got) => { const m = medalInfo(r,t); return '<span class="md t'+m.tier+(got?' got':'')+'" title="'+m.name+' · '+t+' '+unit(r,t)+' seguidos">'+m.big+'<small>'+m.small+'</small></span>'; };
+const RULE_T = {no:{l:"No", c:"var(--del)", svg:'<path d="M7 7l10 10M17 7L7 17"/>'}, si:{l:"Sí", c:"var(--ok)", svg:'<path d="M5 12.5l4.5 4.5L19 7.5"/>'}, cond:{l:"Condición", c:"var(--gold)", svg:'<circle cx="12" cy="12" r="7.5"/><path d="M12 8v4.5l3 1.8"/>'}};
+const ruleIco = t => '<span class="rti" style="--rc:'+RULE_T[t].c+'"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">'+RULE_T[t].svg+'</svg></span>';
+const SHIELD = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l7.5 3v5.5c0 4.6-3.1 8.1-7.5 9.5-4.4-1.4-7.5-4.9-7.5-9.5V6z"/></svg>';
+const rulesHTML = r => !(r.rules||[]).length ? '' : '<section class="rules" style="--c:'+r.color+'" aria-label="Reglas de la rutina"><div class="rh"><span class="seal">'+SHIELD+'</span><div><small>Mis reglas</small><b>'+r.rules.length+' regla'+(r.rules.length===1?'':'s')+' para «'+esc(r.name)+'»</b></div></div><ol>'
+  + r.rules.map((x,i) => '<li class="rl '+x.t+'">'+ruleIco(x.t)+'<span class="rt-t"><em>'+RULE_T[x.t].l+'</em>'+esc(x.text)+'</span><span class="rn">'+["I","II","III","IV","V","VI","VII","VIII","IX","X"][i]+'</span></li>').join("")+'</ol></section>';
 const CROWN = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 8l4 4 5-7 5 7 4-4-2 11H5z"/></svg>';
 const isRecordNow = st => st.cur >= 3 && st.cur === st.best && st.cur > st.prevBest && st.prevBest > 0;
 
 /* ---------- navegación ---------- */
-const VIEWS = ["hoy","mes","rachas","ajustes","rutina"];
+const VIEWS = ["hoy","mes","rachas","ajustes","rutina","revision"];
 let view = ["hoy","mes","rachas","ajustes"].includes(location.hash.slice(1)) ? location.hash.slice(1) : "hoy";
 let heroPct = {day:"", v:0};
+let revMonth = null;
 let prevView = "hoy", detailId = null, dayCursor = today(), monthCursor = ym(today()), selDay = today(), detailMonth = ym(today());
 const $view = document.getElementById("view");
-function go(v){ if (v === "rutina" && view !== "rutina") prevView = view; view = v; try { window.history.replaceState(null,"","#"+v); } catch(e) {} render(); window.scrollTo(0,0); }
+function go(v){ if ((v === "rutina" || v === "revision") && view !== "rutina" && view !== "revision") prevView = view; view = v; try { window.history.replaceState(null,"","#"+v); } catch(e) {} render(); window.scrollTo(0,0); }
 document.querySelectorAll(".tab").forEach(b => b.addEventListener("click", () => go(b.dataset.v)));
 window.addEventListener("hashchange", () => { const v = location.hash.slice(1); if (VIEWS.includes(v) && v !== view && v !== "rutina") { view = v; render(); } });
 document.getElementById("fab").addEventListener("click", () => openRoutine(null));
 function render(){
   if (view === "rutina" && !state.routines.some(r => r.id === detailId)) view = prevView || "hoy";
-  document.querySelectorAll(".tab").forEach(b => { if (b.dataset.v === (view === "rutina" ? prevView : view)) b.setAttribute("aria-current","page"); else b.removeAttribute("aria-current"); });
-  document.getElementById("fab").hidden = view === "ajustes" || view === "rutina";
+  document.querySelectorAll(".tab").forEach(b => { if (b.dataset.v === (view === "rutina" || view === "revision" ? prevView : view)) b.setAttribute("aria-current","page"); else b.removeAttribute("aria-current"); });
+  document.getElementById("fab").hidden = view === "ajustes" || view === "rutina" || view === "revision" || (view === "mes" && calEdit);
   document.body.classList.add("hero-on");
   if (view !== "rutina") document.body.style.removeProperty("--band");
-  ({hoy:renderToday, mes:renderMonth, rachas:renderStreaks, ajustes:renderSettings, rutina:renderDetail})[view]();
+  if (view === "revision" && !revMonth) revMonth = addMonths(ym(today()),-1);
+  ({hoy:renderToday, mes:renderMonth, rachas:renderStreaks, ajustes:renderSettings, rutina:renderDetail, revision:renderReview})[view]();
 }
+function openReview(m){ revMonth = m; go("revision"); }
 function openDetail(id){ detailId = id; detailMonth = ym(today()); go("rutina"); }
 
 /* ---------- marcar ---------- */
@@ -715,6 +822,7 @@ function card(r, d, rest){
   else info.push(esc(ruleText(r)));
   if (r.rule.type === "weekly") { const n = weekCount(r,d), X = r.rule.times; info.push('<span class="dots" aria-label="'+n+' de '+X+' esta semana">'+Array.from({length:Math.max(X,n)}, (_,i) => '<i class="'+(i<n?'on':'')+'"></i>').join("")+'</span> '+n+'/'+X); }
   if (st.cur) info.push(flame(r, st.cur, st.cur+' '+unit(r,st.cur)) + (isRecordNow(st) ? '<span class="rec">'+CROWN+'Récord</span>' : ''));
+  if ((r.rules||[]).length) info.push('<span class="rbadge">'+SHIELD+r.rules.length+' regla'+(r.rules.length===1?'':'s')+'</span>');
   if (r.ex) info.push('<span class="tag">Ejemplo</span>');
   const note = r.notes[d] ? '<span class="note">«'+esc(r.notes[d])+'»</span>' : '';
   const steps = hasSteps(r) && !done && d <= today() ? '<ul class="steps-l">'+r.steps.map(x => '<li><button type="button" class="stp'+(sd.includes(x.id)?' on':'')+'" data-step="'+x.id+'" data-r="'+r.id+'"><span class="bx">'+CHECK+'</span><span>'+esc(x.text)+'</span></button></li>').join("")+'</ul>' : '';
@@ -785,6 +893,73 @@ function weekSummary(){
     +'<div class="nums"><div><b>'+rate+'%</b><small>Cumplido</small></div><div><b>'+perfect+'</b><small>Días perfectos</small></div><div><b>'+top.c+'</b><small>'+esc(unit(top.r,top.c))+' · '+esc(top.r.name)+'</small></div></div></div>';
 }
 
+/* ---------- Revisión del mes ---------- */
+function perfectIn(m){ const td = today(); let n = 0; for (let i=1;i<=lastDayOf(m);i++){ const d = m+"-"+pad(i); if (d > td) break; if (isPerfect(d)) n++; } return n; }
+function monthAgg(m){ const rs = goalLive().filter(r => startOf(r) <= m+"-"+pad(lastDayOf(m))); let o = 0, f = 0, c = 0; rs.forEach(r => { const x = monthStats(r,m); o += x.ok; f += x.fail; c += x.count; }); return {rate: o+f ? Math.round(o/(o+f)*100) : null, count:c, perfect:perfectIn(m), n:rs.length}; }
+function monthReviewCard(){
+  const td = today(), cm = ym(td), pm = addMonths(cm,-1);
+  if (state.revSeen === cm || +td.slice(8) > 10) return "";
+  const A = monthAgg(pm); if (A.rate === null) return "";
+  const P = monthAgg(addMonths(pm,-1)), dl = P.rate !== null ? A.rate - P.rate : null;
+  return '<div class="wsum mrev"><div class="top"><div><div class="eyebrow">Revisión de '+MESES[+pm.slice(5)-1]+'</div><h3>Tu mes, rutina a rutina</h3></div><button class="x" type="button" id="mrX" aria-label="Cerrar">×</button></div>'
+    +'<div class="nums"><div><b>'+A.rate+'%</b><small>Cumplido'+(dl?' · '+(dl>0?'+':'')+dl:'')+'</small></div><div><b>'+A.perfect+'</b><small>Días perfectos</small></div><div><b>'+A.count+'</b><small>Veces hechas</small></div></div>'
+    +'<button class="btn primary" type="button" id="mrGo" style="width:100%;margin-top:12px">Ver la revisión</button></div>';
+}
+const dChip = (v, unitTxt) => v === null || v === 0 ? (v === 0 ? '<span class="dch eq">= igual</span>' : '') : '<span class="dch '+(v>0?'up':'down')+'">'+(v>0?'▲ +':'▼ −')+Math.abs(v)+(unitTxt||'')+'</span>';
+function renderReview(){
+  const m = revMonth, cm = ym(today()), pm = addMonths(m,-1), mi = +m.slice(5)-1, y = m.slice(0,4), cur = m === cm;
+  const A = monthAgg(m), P = monthAgg(pm);
+  const rs = goalLive().filter(r => startOf(r) <= m+"-"+pad(lastDayOf(m))).map(r => { const a = monthStats(r,m), b = monthStats(r,pm); return {r, a, b, dl: a.rate!==null && b.rate!==null ? a.rate-b.rate : null, dc: b.rate!==null || b.count ? a.count-b.count : null}; });
+  const fr = live().filter(isFree).map(r => ({r, a:monthStats(r,m).count, b:monthStats(r,pm).count})).filter(x => x.a || x.b);
+  let h = hero({
+    left:'<button class="back" type="button" id="back">'+AL+' Volver</button>',
+    nav:'<button class="icbtn" type="button" id="rvP" aria-label="Mes anterior">'+AL+'</button><button class="icbtn" type="button" id="rvN" aria-label="Mes siguiente"'+(m>=cm?' disabled':'')+'>'+AR+'</button>',
+    eyebrow:'Revisión del mes'+(cur?' · en curso':''),
+    title:cap(MESES[mi])+' <em>'+y+'</em>',
+    sub: A.rate===null ? 'Sin datos este mes' : '<b>'+A.count+'</b> veces hechas · <b>'+A.perfect+'</b> día'+(A.perfect===1?'':'s')+' perfecto'+(A.perfect===1?'':'s'),
+    right: ringHTML(A.rate, "Cumplimiento del mes", A.rate===100)
+  });
+  if (A.rate !== null) {
+    h += '<div class="tiles"><div class="hl"><small>Cumplimiento</small><b>'+A.rate+'<span>%</span></b>'+(P.rate!==null?'<i class="tdl">'+dChip(A.rate-P.rate," pts")+' vs '+MESES[+pm.slice(5)-1]+'</i>':'')+'</div>'
+      +'<div><small>Días perfectos</small><b>'+A.perfect+'</b>'+(P.rate!==null?'<i class="tdl">'+dChip(A.perfect-P.perfect)+' vs '+MESES[+pm.slice(5)-1]+'</i>':'')+'</div></div>';
+    const withRate = rs.filter(x => x.a.rate !== null);
+    const best = withRate.slice().sort((a,b) => b.a.rate-a.a.rate || b.a.count-a.a.count)[0];
+    const imp = withRate.filter(x => x.dl > 0 && x !== best).sort((a,b) => b.dl-a.dl)[0];
+    const low = withRate.filter(x => x.a.rate < 60 && x !== best).sort((a,b) => a.a.rate-b.a.rate)[0];
+    const hl = [[best,"La mejor del mes", x => x.a.rate+'% cumplido'],[imp,"La que más ha mejorado", x => '+'+x.dl+' puntos'],[low,"Necesita un poco de cariño", x => x.a.rate+'% cumplido']].filter(z => z[0]);
+    if (hl.length) h += '<div class="hls">'+hl.map(([x,l,f]) => '<button type="button" class="hlc" data-open="'+x.r.id+'" style="--c:'+x.r.color+'"><small>'+l+'</small><span class="ic">'+icon(x.r.icon)+'</span><b>'+esc(x.r.name)+'</b><em>'+f(x)+'</em></button>').join("")+'</div>';
+    h += '<div class="section-t"><span>Rutina a rutina</span><small>Frente a '+MESES[+pm.slice(5)-1]+'</small></div><div class="panel">'
+      + rs.slice().sort((a,b) => (b.a.rate??-1)-(a.a.rate??-1)).map(x => {
+          const wk = x.r.rule.type === "weekly", tot = x.a.ok + x.a.fail;
+          let strip = '';
+          if (!wk) { strip = '<div class="mstrip">'; for (let i=1;i<=lastDayOf(m);i++){ const d = m+"-"+pad(i); const cls = d > today() || d < startOf(x.r) ? 'f' : ok(x.r,d) ? 'on' : isDue(x.r,d) && !isRest(d) && !pausedOn(x.r,d) ? 'off' : 'na'; strip += '<i class="'+cls+'"></i>'; } strip += '</div>'; }
+          return '<button type="button" class="rvr" data-open="'+x.r.id+'" style="--c:'+x.r.color+'"><span class="ic">'+icon(x.r.icon)+'</span><span class="bd"><span class="l1"><b>'+esc(x.r.name)+'</b><span class="pc">'+(x.a.rate===null?'—':x.a.rate+'%')+'</span></span>'
+            +'<span class="l2">'+(wk ? x.a.ok+' de '+tot+' semanas cumplidas' : x.a.ok+' de '+tot+' días')+' '+dChip(x.dl," pts")+'</span>'
+            +'<span class="meter"><i style="width:'+(x.a.rate||0)+'%"></i></span>'+strip+'</span></button>';
+        }).join("")+'</div>';
+  } else h += '<div class="empty" style="margin-top:16px"><b>Sin datos</b>Este mes todavía no tenías rutinas en marcha.</div>';
+  if (fr.length) h += '<div class="section-t"><span>Libres</span><small>Veces en el mes</small></div><div class="panel">'+fr.map(x => '<button type="button" class="rvr" data-open="'+x.r.id+'" style="--c:'+x.r.color+'"><span class="ic">'+icon(x.r.icon)+'</span><span class="bd"><span class="l1"><b>'+esc(x.r.name)+'</b><span class="pc">'+x.a+'</span></span><span class="l2">'+(x.a===1?'vez':'veces')+' · '+dChip(x.a-x.b)+' vs '+MESES[+pm.slice(5)-1]+'</span></span></button>').join("")+'</div>';
+  // el año en meses
+  const all = goalLive().filter(r => startOf(r) <= y+"-12-31");
+  if (all.length) {
+    const cell = (rate, mk, c) => { const fut = mk > cm; return '<button type="button" class="yc'+(mk===m?' sel':'')+(fut?' fut':'')+'" data-ym="'+mk+'"'+(fut?' disabled':'')+' style="--c:'+c+';--a:'+(rate===null?0:Math.max(.12, rate/100))+'" aria-label="'+cap(MESES[+mk.slice(5)-1])+': '+(rate===null?'sin datos':rate+'%')+'">'+(rate===null?'':'<span>'+rate+'</span>')+'</button>'; };
+    h += '<div class="section-t"><span>El año en meses</span><small>'+y+' · toca un mes</small></div><div class="panel ygrid">'
+      + '<div class="yr hd"><span></span>'+MESES.map(x => '<b>'+x[0].toUpperCase()+'</b>').join("")+'</div>'
+      + '<div class="yr tot"><span>Total</span>'+MESES.map((_,i) => { const mk = y+"-"+pad(i+1); return cell(mk > cm ? null : monthAgg(mk).rate, mk, "var(--gold)"); }).join("")+'</div>'
+      + all.map(r => '<div class="yr"><span><i style="background:'+r.color+'"></i>'+esc(r.name)+'</span>'+MESES.map((_,i) => { const mk = y+"-"+pad(i+1); return cell(mk > cm ? null : monthStats(r,mk).rate, mk, r.color); }).join("")+'</div>').join("")
+      + '<p class="hint" style="margin:8px 0 0">El número es el % cumplido de cada mes; cuanto más intenso el color, mejor.</p></div>';
+  }
+  state.monthNotes = state.monthNotes || {};
+  h += '<div class="section-t"><span>Mi reflexión del mes</span></div><textarea class="mnote" id="mNote" maxlength="600" placeholder="Qué ha funcionado, qué cambiarías el mes que viene…">'+esc(state.monthNotes[m]||"")+'</textarea>';
+  $view.innerHTML = h; animateRing();
+  const on = (id,fn) => { const el = document.getElementById(id); if (el) el.addEventListener("click", fn); };
+  on("back", () => go(prevView || "rachas"));
+  on("rvP", () => { revMonth = addMonths(m,-1); render(); }); on("rvN", () => { if (m < cm) { revMonth = addMonths(m,1); render(); } });
+  $view.querySelectorAll("[data-ym]").forEach(b => b.addEventListener("click", () => { revMonth = b.dataset.ym; render(); window.scrollTo(0,0); }));
+  $view.querySelectorAll("[data-open]").forEach(b => b.addEventListener("click", () => { detailId = b.dataset.open; detailMonth = m; view = "rutina"; render(); window.scrollTo(0,0); }));
+  const tn = document.getElementById("mNote"); tn.addEventListener("input", () => { const v = tn.value.trim(); if (v) state.monthNotes[m] = v; else delete state.monthNotes[m]; save(); });
+}
+
 /* ---------- vista Hoy ---------- */
 function renderToday(){
   const d = dayCursor, td = today(), dt = parse(d), act = activeOn(d);
@@ -806,7 +981,7 @@ function renderToday(){
     right:ringHTML(pct, (pct===null?0:pct)+' % de las rutinas hechas', all, from),
     after:q ? '<p class="quote">'+esc(q)+'</p>' : ''
   });
-  if (d === td) h += weekSummary();
+  if (d === td) h += monthReviewCard() || weekSummary();
   if (isRest(d)) h += '<div class="banner rest"><span><b>Día libre.</b> Lo que no hagas '+(d===td?'hoy':'ese día')+' no rompe tus rachas.</span><button type="button" id="unrest">Quitar</button></div>';
   h += banners();
   if (!live().length) h += '<div class="section-t"><span>Tus rutinas</span></div><div class="empty"><b>Empieza tu primera rutina</b>Pulsa «Nueva» y elige cada cuánto quieres hacerla: cada día, días concretos o unas veces por semana.</div>';
@@ -836,21 +1011,41 @@ function renderToday(){
   on("mkrest", () => toggleRest(d));
   on("unrest", () => toggleRest(d));
   on("sumX", () => { state.sumSeen = monday(today()); save(); render(); });
+  on("mrX", () => { state.revSeen = ym(today()); save(); render(); });
+  on("mrGo", () => { state.revSeen = ym(today()); save(); openReview(addMonths(ym(today()),-1)); });
 }
 
 /* ---------- vista Mes (todas las rutinas) ---------- */
-function renderMonth(){
-  const m = monthCursor, td = today(), first = m+"-01", offset = wd(first), last = lastDayOf(m), mi = +m.slice(5)-1;
-  let perfect = 0;
-  let cal = '<div class="cal">'+WD.map(w => '<div class="wdh">'+w+'</div>').join("")+'<div></div>'.repeat(offset);
+let calEdit = false;
+function calSorted(rs){
+  const ord = r => isFree(r) ? 2 : r.rule.type === "weekly" ? 1 : 0, co = state.calOrder || [];
+  return rs.slice().sort((a,b) => { const ia = co.indexOf(a.id), ib = co.indexOf(b.id); if (ia >= 0 && ib >= 0) return ia - ib; if (ia >= 0) return -1; if (ib >= 0) return 1; return ord(a)-ord(b) || state.routines.indexOf(a)-state.routines.indexOf(b); });
+}
+function miniCal(r, m){
+  const td = today(), first = m+"-01", offset = wd(first), last = lastDayOf(m), start = startOf(r), wk = r.rule.type === "weekly", free = isFree(r), ms = monthStats(r, m);
+  let g = '<div class="mg">'+WD.map(w => '<em>'+w+'</em>').join("")+'<i class="x"></i>'.repeat(offset);
   for (let i=1;i<=last;i++){
-    const d = m+"-"+pad(i), fut = d > td, done = live().filter(r => ok(r,d)), pf = !fut && isPerfect(d), rs = isRest(d);
-    if (pf) perfect++;
-    cal += '<button type="button" class="cd'+(fut?' fut':'')+(pf?' perfect':'')+(rs&&!pf?' rest':'')+(d===td?' today':'')+(d===selDay?' sel':'')+'" data-day="'+d+'" aria-label="'+longDate(d)+': '+done.length+' rutinas hechas'+(rs?', día libre':'')+'">'+i
-      +(done.length?'<span class="dd">'+done.slice(0,6).map(r => '<i style="--c:'+r.color+'"></i>').join("")+'</span>':'')+'</button>';
+    const d = m+"-"+pad(i); let c;
+    if (d > td || d < start) c = "f";
+    else if (ok(r,d)) c = "on";
+    else if (pausedOn(r,d)) c = "ps";
+    else if (isRest(d)) c = "rs";
+    else if (wk || free || !isDue(r,d)) c = "nd";
+    else c = d === td ? "nd" : "off";
+    g += '<i class="'+c+(d===td?' td':'')+'">'+i+'</i>';
   }
-  cal += '</div>';
-  const legend = '<div class="legend">'+live().map(r => '<span><i style="--c:'+r.color+'"></i>'+esc(r.name)+'</span>').join("")+'<span><i class="pf"></i>Día perfecto</span><span><i class="rs"></i>Día libre</span></div>';
+  g += '</div>';
+  let cnt;
+  if (free) cnt = ms.count+' '+(ms.count===1?'vez':'veces');
+  else if (wk) cnt = ms.ok+'/'+(ms.ok+ms.fail || 0)+' sem.';
+  else cnt = ms.rate === null ? '—' : ms.ok+'/'+(ms.ok+ms.fail);
+  const sub = free ? 'Libre' : wk ? r.rule.times+' veces/sem' : ms.rate === null ? '' : ms.rate+'%';
+  return '<button type="button" class="mini" data-mini="'+r.id+'" style="--c:'+r.color+'" aria-label="'+esc(r.name)+': '+cnt+'"><span class="mh"><b>'+esc(r.name)+'</b><span class="mn">'+cnt+'</span></span>'+(sub?'<span class="ms">'+sub+'</span>':'')+g+'</button>';
+}
+function renderMonth(){
+  const m = monthCursor, td = today(), last = lastDayOf(m), mi = +m.slice(5)-1;
+  let perfect = 0;
+  for (let i=1;i<=last;i++){ const d = m+"-"+pad(i); if (d <= td && isPerfect(d)) perfect++; }
   const agg = goalLive().map(r => monthStats(r,m)), o = agg.reduce((s,x) => s+x.ok, 0), f = agg.reduce((s,x) => s+x.fail, 0), rate = o+f ? Math.round(o/(o+f)*100) : null;
   let h = hero({
     eyebrow:(m===ym(td)?'Este mes · ':'')+m.slice(0,4),
@@ -860,18 +1055,26 @@ function renderMonth(){
     right:'<div class="statc" role="img" aria-label="'+perfect+' '+(perfect===1?'día perfecto':'días perfectos')+'"><b>'+perfect+'</b><small>'+(perfect===1?'Día<br>perfecto':'Días<br>perfectos')+'</small></div>'
   });
   h += banners();
-  h += '<div class="section-t"><span>Calendario</span><small>'+perfect+' día'+(perfect===1?'':'s')+' perfecto'+(perfect===1?'':'s')+'</small></div><div class="panel">'+cal+legend+'</div>';
-  if (ym(selDay) === m) {
-    const act = activeOn(selDay);
-    h += '<div class="section-t"><span>'+(selDay===td?'Hoy, ':'')+longDate(selDay)+'</span><small>'+(selDay>td?'Aún no ha llegado':isRest(selDay)?'Día libre':'Toca para marcar')+'</small></div>';
-    h += act.length ? '<ul class="list">'+act.map(r => card(r, selDay, !isDue(r,selDay) && r.rule.type !== "weekly" && !isFree(r))).join("")+'</ul>' : '<div class="empty"><b>Sin rutinas</b>Ese día aún no tenías rutinas.</div>';
-  }
+  const rs = live().filter(r => startOf(r) <= m+"-"+pad(last));
+  const sorted = calSorted(rs);
+  h += '<div class="section-t"><span>Por rutina</span>'+(rs.length > 1 ? '<button class="linkbtn ordb'+(calEdit?' on':'')+'" type="button" id="calOrd">'+(calEdit?'Listo':'Ordenar')+'</button>' : '')+'</div>';
+  if (calEdit) h += '<p class="hint" style="margin:-4px 0 10px">Usa las flechas para mover cada calendario. El orden se guarda solo.</p>';
+  h += rs.length ? '<div class="minis'+(calEdit?' editing':'')+'">'+sorted.map((r,i) => calEdit ? '<div class="mwrap">'+miniCal(r, m)+'<div class="mvbar"><button type="button" data-cm="'+r.id+'" data-d="-1" aria-label="Mover antes"'+(i===0?' disabled':'')+'>'+AL+'</button><button type="button" data-cm="'+r.id+'" data-d="1" aria-label="Mover después"'+(i===sorted.length-1?' disabled':'')+'>'+AR+'</button></div></div>' : miniCal(r, m)).join("")+'</div>'
+    +'<div class="mlegend"><span><i class="on"></i>Hecho</span><span><i class="off"></i>No hecho</span><span><i class="rs"></i>Día libre</span><span><i class="td"></i>Hoy</span></div>'
+    +'<p class="hint" style="text-align:center">Para corregir un día, abre la rutina y toca ese día en su calendario.</p>'
+    : '<div class="empty"><b>Sin rutinas</b>Este mes aún no tenías rutinas.</div>';
   $view.innerHTML = h; bindBanners();
-  if (selDay <= td) bindCards(selDay); else $view.querySelectorAll("[data-open]").forEach(b => b.addEventListener("click", () => openDetail(b.dataset.open)));
-  $view.querySelectorAll("[data-day]").forEach(b => b.addEventListener("click", () => { selDay = b.dataset.day; render(); }));
-  document.getElementById("mPrev").addEventListener("click", () => { monthCursor = addMonths(monthCursor,-1); selDay = monthCursor+"-01"; render(); });
-  document.getElementById("mNext").addEventListener("click", () => { monthCursor = addMonths(monthCursor,1); selDay = monthCursor === ym(today()) ? today() : monthCursor+"-01"; render(); });
-  document.getElementById("mNow").addEventListener("click", () => { monthCursor = ym(today()); selDay = today(); render(); });
+  if (!calEdit) $view.querySelectorAll("[data-mini]").forEach(b => b.addEventListener("click", () => { detailId = b.dataset.mini; detailMonth = m; go("rutina"); }));
+  else $view.querySelectorAll("[data-mini]").forEach(b => { b.tabIndex = -1; b.setAttribute("aria-disabled","true"); });
+  const co = document.getElementById("calOrd"); if (co) co.addEventListener("click", () => { calEdit = !calEdit; render(); });
+  $view.querySelectorAll("[data-cm]").forEach(b => b.addEventListener("click", () => {
+    const ids = calSorted(live()).map(r => r.id), i = ids.indexOf(b.dataset.cm), j = i + (+b.dataset.d); if (j < 0 || j >= ids.length) return;
+    [ids[i], ids[j]] = [ids[j], ids[i]]; state.calOrder = ids; save(); render(); buzz(8);
+    const nb = $view.querySelector('[data-cm="'+b.dataset.cm+'"][data-d="'+b.dataset.d+'"]'); if (nb && !nb.disabled) nb.focus();
+  }));
+  document.getElementById("mPrev").addEventListener("click", () => { monthCursor = addMonths(monthCursor,-1); render(); });
+  document.getElementById("mNext").addEventListener("click", () => { monthCursor = addMonths(monthCursor,1); render(); });
+  document.getElementById("mNow").addEventListener("click", () => { monthCursor = ym(today()); render(); });
 }
 
 /* ---------- premio: medalla o récord ---------- */
@@ -1003,6 +1206,7 @@ function renderDetail(){
     sub:(isFree(r) ? 'Sin racha ni objetivo: la marcas cuando la haces' : st.cur ? flame(r, st.cur, '<b>'+st.cur+' '+unit(r,st.cur)+'</b>')+' de racha' : 'Sin racha ahora mismo')+(hasSteps(r)?' · '+r.steps.length+' pasos':'')+'<br>Desde el '+shortDate(start),
     after:'<div class="hactions"><button class="btn-h" type="button" id="edit">Editar</button>'+(r.archived?'':'<button class="btn-h" type="button" id="pause">'+(paused?'Reanudar':'Pausar')+'</button>')+'<button class="btn-h" type="button" id="arch">'+(r.archived?'Recuperar':'Archivar')+'</button></div>'
   })
+    + rulesHTML(r)
     +(paused && !r.archived ? '<div class="banner"><span><b>En pausa</b> desde el '+shortDate(r.pauses[r.pauses.length-1].from)+'. No aparece en Hoy y no rompe su racha.</span><button type="button" id="pause2">Reanudar</button></div>' : '')
     +(r.archived ? '<div class="banner"><span><b>Archivada.</b> Conservas su historial y sus medallas, pero ya no aparece en tus listas.</span><button type="button" id="arch2">Recuperar</button></div>' : '')
     +(isFree(r) ? freeTiles(r, m, mi, pms)
@@ -1068,6 +1272,7 @@ function renderStreaks(){
   });
   h += '<div class="big3"><div><small>Días perfectos</small><b>'+perfect+'</b></div><div><small>Seguidos</small><b>'+run+'</b></div><div><small>Medallas</small><b>'+medalsN+'</b></div></div>';
   h += deltaTxt(rateNow, ratePrev, MESES[+pm.slice(5)-1]);
+  h += '<button type="button" class="revlink" id="revOpen"><span><small>Revisión del mes</small><b>'+cap(MESES[+pm.slice(5)-1])+': cómo te fue, rutina a rutina</b></span>'+AR+'</button>';
   h += banners();
   if (!rs.length) { h += '<div class="section-t"><span>Ranking</span></div><div class="empty"><b>Sin rutinas</b>Crea una rutina y aquí verás tus rachas.</div>'; $view.innerHTML = h; bindBanners(); animateRing(); return; }
   const eq = (r,n) => r.rule.type === "weekly" ? n*7 : n;
@@ -1085,6 +1290,7 @@ function renderStreaks(){
   if (frees.length) h += '<div class="section-t"><span>Libres</span><small>Veces en '+MESES[+m.slice(5)-1]+'</small></div><div class="panel rank">'
     + frees.map(r => { const n = monthStats(r,m).count, p = monthStats(r,pm).count; return '<button type="button" class="rk" data-open="'+r.id+'" style="--c:'+r.color+'"><span class="ic">'+icon(r.icon)+'</span><span class="n">'+esc(r.name)+'<small>'+p+' '+(p===1?'vez':'veces')+' en '+MESES[+pm.slice(5)-1]+'</small></span><span class="v">'+n+'<span>'+(n===1?'vez':'veces')+'</span></span></button>'; }).join("") + '</div>';
   $view.innerHTML = h; bindBanners(); animateRing();
+  { const ro = document.getElementById("revOpen"); if (ro) ro.addEventListener("click", () => openReview(pm)); }
   $view.querySelectorAll("[data-open]").forEach(b => b.addEventListener("click", () => openDetail(b.dataset.open)));
 }
 
@@ -1181,6 +1387,8 @@ function openRoutine(r){
   let f = editing ? {name:r.name, icon:r.icon, color:r.color, type:r.rule.type, days:(r.rule.days||[0,2,4]).slice(), times:r.rule.times||3, time:r.time||"", goal:goalOf(r), unit:r.unit||""}
     : {name:"", icon:"estrella", color:COLORS[state.routines.length % COLORS.length], type:"daily", days:[0,2,4], times:3, time:"", goal:1, unit:""};
   f.steps = editing ? (r.steps||[]).map(x => ({id:x.id, text:x.text})) : [];
+  f.rules = editing ? (r.rules||[]).map(x => ({id:x.id, t:x.t, text:x.text})) : [];
+  let focusRule = false;
   let focusStep = false;
   let confirmDel = false;
   const draw = () => {
@@ -1201,6 +1409,9 @@ function openRoutine(r){
       +'<div class="field"><span class="lbl">Pasos (opcional)</span>'+(f.goal === 1
         ? '<div class="stedit">'+f.steps.map((x,i) => '<div class="se"><span>'+(i+1)+'</span><input type="text" id="st-'+x.id+'" data-st="'+i+'" maxlength="40" value="'+esc(x.text)+'" placeholder="Paso '+(i+1)+'" aria-label="Paso '+(i+1)+'"><button type="button" class="x" data-rst="'+i+'" aria-label="Quitar paso">×</button></div>').join("")+'</div><button class="linkbtn" type="button" id="addStep" style="align-self:flex-start">+ Añadir paso</button><p class="hint" style="margin-top:0">Por ejemplo: limpiador → sérum → crema. La rutina se completa al marcar el último paso.</p>'
         : '<p class="hint" style="margin-top:0">Los pasos son para rutinas de sí / no. Deja la cantidad en 1 para usarlos.</p>')+'</div>'
+      +'<div class="field"><span class="lbl">Reglas (opcional)</span><div class="rledit">'+f.rules.map((x,i) => '<div class="re"><button type="button" class="rtype" data-rty="'+i+'" aria-label="Tipo: '+RULE_T[x.t].l+'. Toca para cambiar">'+ruleIco(x.t)+'</button><input type="text" data-rl="'+i+'" maxlength="60" value="'+esc(x.text)+'" placeholder="'+(x.t==="no"?"Nada de azúcar":x.t==="si"?"La miel sí está permitida":"Solo entre semana")+'" aria-label="Regla '+(i+1)+'"><button type="button" class="x" data-rrl="'+i+'" aria-label="Quitar regla">×</button></div>').join("")
+        +'<div class="row" style="gap:6px;flex-wrap:wrap">'+[["no","+ No se permite"],["si","+ Sí se permite"],["cond","+ Condición"]].map(([t,l]) => '<button type="button" class="addrule" data-addr="'+t+'" style="--rc:'+RULE_T[t].c+'">'+l+'</button>').join("")+'</div></div>'
+        +'<p class="hint">Por ejemplo, para «No comer azúcar»: ✗ Nada de dulces · ◷ Solo entre semana · ✓ La miel sí está permitida. Toca el símbolo de una regla para cambiar su tipo.</p></div>'
       +'<div class="field"><span class="lbl">Color</span><div class="palette">'+COLORS.map(c => '<button type="button" style="--cat:'+c+'" data-col="'+c+'" aria-pressed="'+(c===f.color)+'" aria-label="Color"></button>').join("")+'</div></div>'
       +'<div class="field"><span class="lbl">Icono</span><div class="icons">'+PICKABLE.map(k => '<button type="button" data-ico="'+k+'" aria-pressed="'+(k===f.icon)+'" aria-label="Icono '+k+'">'+icon(k)+'</button>').join("")+'</div></div>'
       +'<div class="actions">'+(editing?'<button class="btn danger" type="button" id="rDel">Eliminar</button>':'')+'<span class="grow"></span><button class="btn" type="button" id="rCancel">Cancelar</button><button class="btn primary" type="submit">Guardar</button></div>'
@@ -1212,6 +1423,11 @@ function openRoutine(r){
     form.querySelectorAll("[data-st]").forEach(inp => { inp.addEventListener("input", () => { f.steps[+inp.dataset.st].text = inp.value; }); inp.addEventListener("keydown", e => { if (e.key === "Enter") { e.preventDefault(); f.steps.push({id:uid(), text:""}); focusStep = true; draw(); } }); });
     form.querySelectorAll("[data-rst]").forEach(b => b.addEventListener("click", () => { f.steps.splice(+b.dataset.rst,1); draw(); }));
     const as = document.getElementById("addStep"); if (as) as.addEventListener("click", () => { f.steps.push({id:uid(), text:""}); focusStep = true; draw(); });
+    form.querySelectorAll("[data-rl]").forEach(inp => inp.addEventListener("input", () => { f.rules[+inp.dataset.rl].text = inp.value; }));
+    form.querySelectorAll("[data-rrl]").forEach(b => b.addEventListener("click", () => { f.rules.splice(+b.dataset.rrl,1); draw(); }));
+    form.querySelectorAll("[data-rty]").forEach(b => b.addEventListener("click", () => { const x = f.rules[+b.dataset.rty], o = ["no","si","cond"]; x.t = o[(o.indexOf(x.t)+1)%3]; draw(); }));
+    form.querySelectorAll("[data-addr]").forEach(b => b.addEventListener("click", () => { f.rules.push({id:uid(), t:b.dataset.addr, text:""}); focusRule = true; draw(); }));
+    if (focusRule) { focusRule = false; const all = form.querySelectorAll("[data-rl]"); if (all.length) all[all.length-1].focus(); }
     if (focusStep) { focusStep = false; const all = form.querySelectorAll("[data-st]"); if (all.length) all[all.length-1].focus(); }
     form.querySelectorAll('input[name=rType]').forEach(x => x.addEventListener("change", () => { f.type = x.value; draw(); }));
     form.querySelectorAll('input[name=rTime]').forEach(x => x.addEventListener("change", () => { f.time = x.value; }));
@@ -1232,7 +1448,8 @@ function openRoutine(r){
       if (f.type === "days" && !f.days.length) { toast("Elige al menos un día de la semana"); return; }
       const rule = f.type === "free" ? {type:"free"} : f.type === "weekly" ? {type:"weekly", times:f.times} : f.type === "days" ? {type:"days", days:f.days.slice().sort()} : {type:"daily"};
       const steps = f.goal === 1 ? f.steps.map(x => ({id:x.id, text:x.text.trim()})).filter(x => x.text) : [];
-      const data = {name, icon:f.icon, color:f.color, rule, time:f.time, goal:f.goal, unit:f.goal > 1 ? f.unit.trim() : "", steps};
+      const rules = f.rules.map(x => ({id:x.id, t:x.t, text:x.text.trim()})).filter(x => x.text).slice(0,10);
+      const data = {name, icon:f.icon, color:f.color, rule, time:f.time, goal:f.goal, unit:f.goal > 1 ? f.unit.trim() : "", steps, rules};
       if (editing) { Object.assign(r, data); delete r.ex; }
       else state.routines.push(Object.assign({id:uid(), created:today(), done:{}, notes:{}, stepsDone:{}, pauses:[]}, data));
       save(); closeSheet(); render(); toast(editing ? "Rutina guardada" : "Rutina creada. ¡A por la primera racha!");
